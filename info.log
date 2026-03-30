@@ -1,0 +1,347 @@
+2024-07-23 10:55:23,453 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5050
+ * Running on http://10.2.82.101:5050
+2024-07-23 10:55:23,453 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [33mPress CTRL+C to quit[0m
+2024-07-23 10:55:51,815 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5050
+ * Running on http://10.2.82.101:5050
+2024-07-23 10:55:51,815 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [33mPress CTRL+C to quit[0m
+2024-07-23 10:55:51,843 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-07-23 10:55:52,649 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-07-23 10:55:52,655 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-07-23 10:59:02,214 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5050
+ * Running on http://10.2.82.101:5050
+2024-07-23 10:59:02,215 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [33mPress CTRL+C to quit[0m
+2024-07-23 10:59:02,228 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-07-23 10:59:03,023 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-07-23 10:59:03,029 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-07-23 11:00:10,948 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-07-23 11:00:10,950 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-07-23 11:00:10,950 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-07-23 11:00:10,951 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-07-23 11:00:11,914 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-07-23 11:00:12,690 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-07-23 11:00:12,696 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-07-23 11:00:20,526 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\__init__.py', reloading
+2024-07-23 11:00:20,527 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\__init__.py', reloading
+2024-07-23 11:00:20,542 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\exceptions.py', reloading
+2024-07-23 11:00:20,593 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\_base_connection.py', reloading
+2024-07-23 11:00:20,595 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\__init__.py', reloading
+2024-07-23 11:00:20,596 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\connection.py', reloading
+2024-07-23 11:00:20,598 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\timeout.py', reloading
+2024-07-23 11:00:20,600 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\request.py', reloading
+2024-07-23 11:00:20,602 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\util.py', reloading
+2024-07-23 11:00:20,604 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\brotli.py', reloading
+2024-07-23 11:00:20,611 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\response.py', reloading
+2024-07-23 11:00:20,613 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\retry.py', reloading
+2024-07-23 11:00:20,615 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\ssl_.py', reloading
+2024-07-23 11:00:20,620 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\url.py', reloading
+2024-07-23 11:00:20,636 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\ssltransport.py', reloading
+2024-07-23 11:00:20,638 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\wait.py', reloading
+2024-07-23 11:00:20,640 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\_collections.py', reloading
+2024-07-23 11:00:20,642 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\_version.py', reloading
+2024-07-23 11:00:20,643 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\connectionpool.py', reloading
+2024-07-23 11:00:20,647 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\_request_methods.py', reloading
+2024-07-23 11:00:20,654 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\filepost.py', reloading
+2024-07-23 11:00:20,655 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\fields.py', reloading
+2024-07-23 11:00:20,658 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\response.py', reloading
+2024-07-23 11:00:20,661 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\connection.py', reloading
+2024-07-23 11:00:20,663 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\ssl_match_hostname.py', reloading
+2024-07-23 11:00:20,664 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\ipaddress.py', reloading
+2024-07-23 11:00:20,668 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\proxy.py', reloading
+2024-07-23 11:00:20,669 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\poolmanager.py', reloading
+2024-07-23 11:00:20,673 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\exceptions.py', reloading
+2024-07-23 11:00:20,675 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\compat.py', reloading
+2024-07-23 11:00:20,677 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\__init__.py', reloading
+2024-07-23 11:00:20,679 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\compat.py', reloading
+2024-07-23 11:00:20,680 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\universaldetector.py', reloading
+2024-07-23 11:00:20,682 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\charsetgroupprober.py', reloading
+2024-07-23 11:00:20,683 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\enums.py', reloading
+2024-07-23 11:00:20,684 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\charsetprober.py', reloading
+2024-07-23 11:00:20,686 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\escprober.py', reloading
+2024-07-23 11:00:20,688 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\codingstatemachine.py', reloading
+2024-07-23 11:00:20,690 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\escsm.py', reloading
+2024-07-23 11:00:20,691 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\latin1prober.py', reloading
+2024-07-23 11:00:20,693 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\mbcsgroupprober.py', reloading
+2024-07-23 11:00:20,694 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\utf8prober.py', reloading
+2024-07-23 11:00:20,695 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\mbcssm.py', reloading
+2024-07-23 11:00:20,696 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\sjisprober.py', reloading
+2024-07-23 11:00:20,698 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\mbcharsetprober.py', reloading
+2024-07-23 11:00:20,699 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\chardistribution.py', reloading
+2024-07-23 11:00:20,700 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\euctwfreq.py', reloading
+2024-07-23 11:00:20,701 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\euckrfreq.py', reloading
+2024-07-23 11:00:20,703 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\gb2312freq.py', reloading
+2024-07-23 11:00:20,704 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\big5freq.py', reloading
+2024-07-23 11:00:20,706 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\jisfreq.py', reloading
+2024-07-23 11:00:20,708 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\jpcntx.py', reloading
+2024-07-23 11:00:20,710 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\eucjpprober.py', reloading
+2024-07-23 11:00:20,711 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\gb2312prober.py', reloading
+2024-07-23 11:00:20,712 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\euckrprober.py', reloading
+2024-07-23 11:00:20,713 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\cp949prober.py', reloading
+2024-07-23 11:00:20,715 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\big5prober.py', reloading
+2024-07-23 11:00:20,716 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\euctwprober.py', reloading
+2024-07-23 11:00:20,717 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\sbcsgroupprober.py', reloading
+2024-07-23 11:00:20,719 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\sbcharsetprober.py', reloading
+2024-07-23 11:00:20,721 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\langcyrillicmodel.py', reloading
+2024-07-23 11:00:20,723 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\langgreekmodel.py', reloading
+2024-07-23 11:00:20,724 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\langbulgarianmodel.py', reloading
+2024-07-23 11:00:20,725 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\langthaimodel.py', reloading
+2024-07-23 11:00:20,727 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\langhebrewmodel.py', reloading
+2024-07-23 11:00:20,728 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\hebrewprober.py', reloading
+2024-07-23 11:00:20,730 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\langturkishmodel.py', reloading
+2024-07-23 11:00:20,731 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\chardet\\version.py', reloading
+2024-07-23 11:00:20,733 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\__init__.py', reloading
+2024-07-23 11:00:20,740 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\errors.py', reloading
+2024-07-23 11:00:20,741 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\raw_json.py', reloading
+2024-07-23 11:00:20,742 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\decoder.py', reloading
+2024-07-23 11:00:20,744 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\compat.py', reloading
+2024-07-23 11:00:20,745 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\scanner.py', reloading
+2024-07-23 11:00:20,747 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\encoder.py', reloading
+2024-07-23 11:00:20,749 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\http\\cookiejar.py', reloading
+2024-07-23 11:00:20,771 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\http\\cookies.py', reloading
+2024-07-23 11:00:20,776 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\charset_normalizer\\__init__.py', reloading
+2024-07-23 11:00:20,778 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\charset_normalizer\\api.py', reloading
+2024-07-23 11:00:20,780 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\charset_normalizer\\cd.py', reloading
+2024-07-23 11:00:20,781 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\charset_normalizer\\constant.py', reloading
+2024-07-23 11:00:20,790 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\charset_normalizer\\utils.py', reloading
+2024-07-23 11:00:20,793 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\charset_normalizer\\models.py', reloading
+2024-07-23 11:00:20,796 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\charset_normalizer\\legacy.py', reloading
+2024-07-23 11:00:20,797 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\charset_normalizer\\version.py', reloading
+2024-07-23 11:00:20,798 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\packages.py', reloading
+2024-07-23 11:00:20,800 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\idna\\__init__.py', reloading
+2024-07-23 11:00:20,802 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\idna\\package_data.py', reloading
+2024-07-23 11:00:20,803 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\idna\\core.py', reloading
+2024-07-23 11:00:20,805 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\idna\\idnadata.py', reloading
+2024-07-23 11:00:20,807 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\idna\\intranges.py', reloading
+2024-07-23 11:00:20,809 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\utils.py', reloading
+2024-07-23 11:00:20,813 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\certs.py', reloading
+2024-07-23 11:00:20,815 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\certifi\\__init__.py', reloading
+2024-07-23 11:00:20,816 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\certifi\\core.py', reloading
+2024-07-23 11:00:20,818 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\importlib\\resources.py', reloading
+2024-07-23 11:00:20,819 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\importlib\\_common.py', reloading
+2024-07-23 11:00:20,823 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\__version__.py', reloading
+2024-07-23 11:00:20,824 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\_internal_utils.py', reloading
+2024-07-23 11:00:20,826 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\cookies.py', reloading
+2024-07-23 11:00:20,828 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\structures.py', reloading
+2024-07-23 11:00:20,829 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\api.py', reloading
+2024-07-23 11:00:20,910 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-07-23 11:00:21,731 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-07-23 11:00:21,738 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-07-23 11:00:21,769 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240717.py[line:205] - INFO: factory: laiwu
+2024-07-23 11:00:28,979 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240717.py[line:91] - INFO: axle_param: {'axle_type': 'Ë«ÇÅ', 'vin': 'RA152497', 'S': '-0.6', 'T1': '3.12', 'T2': '1.98', 'P13': '-6.21', 'P12': '19.50'}
+2024-07-23 11:00:28,987 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240717.py[line:245] - INFO: ÏìÓ¦Ê±¼ä 7.209430932998657
+2024-07-23 11:00:28,988 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: 10.2.82.101 - - [23/Jul/2024 11:00:28] "GET / HTTP/1.1" 200 -
+2024-07-23 11:02:42,383 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_flask_server_20240717.py', reloading
+2024-07-23 11:02:42,384 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_flask_server_20240717.py', reloading
+2024-07-23 11:02:42,384 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_flask_server_20240717.py', reloading
+2024-07-23 11:02:42,384 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_flask_server_20240717.py', reloading
+2024-07-23 11:02:43,392 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-07-23 11:02:44,481 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-07-23 11:02:44,488 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-07-23 11:02:45,826 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240717.py[line:205] - INFO: factory: laiwu
+2024-07-23 11:02:54,945 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240717.py[line:211] - INFO: lllll
+2024-07-23 11:02:54,945 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240717.py[line:91] - INFO: axle_param: {'axle_type': 'Ë«ÇÅ', 'vin': 'RA152497', 'S': '-0.6', 'T1': '3.12', 'T2': '1.98', 'P13': '-6.21', 'P12': '19.50'}
+2024-07-23 11:02:54,946 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240717.py[line:246] - INFO: ÏìÓ¦Ê±¼ä 9.120096445083618
+2024-07-23 11:02:54,947 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: 10.2.82.101 - - [23/Jul/2024 11:02:54] "GET / HTTP/1.1" 200 -
+2024-08-12 10:10:58,009 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5050
+ * Running on http://10.2.82.101:5050
+2024-08-12 10:10:58,009 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [33mPress CTRL+C to quit[0m
+2024-08-12 10:10:58,023 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:10:58,557 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:10:58,568 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:11:09,673 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:11:09,752 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:11:10,295 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:11:10,298 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:11:10,318 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:54] - INFO: factory: laiwu
+2024-08-12 10:11:15,398 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_À³Îß¿¨³µ.py[line:67] - INFO: axle_param: {'axle_type': 'Ë«ÇÅ', 'vin': 'RA152497', 'S': '-0.6', 'T1': '3.12', 'T2': '1.98', 'P13': '-6.21', 'P12': '19.50'}
+2024-08-12 10:11:15,398 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:94] - INFO: ÏìÓ¦Ê±¼ä 5.079858064651489
+2024-08-12 10:11:15,399 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: 10.2.82.101 - - [12/Aug/2024 10:11:15] "GET / HTTP/1.1" 200 -
+2024-08-12 10:13:17,101 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\encodings\\__init__.py', reloading
+2024-08-12 10:13:17,102 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\codecs.py', reloading
+2024-08-12 10:13:17,104 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\encodings\\aliases.py', reloading
+2024-08-12 10:13:17,105 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\encodings\\utf_8.py', reloading
+2024-08-12 10:13:17,106 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\encodings\\gbk.py', reloading
+2024-08-12 10:13:17,108 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\encodings\\latin_1.py', reloading
+2024-08-12 10:13:17,109 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\io.py', reloading
+2024-08-12 10:13:17,110 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\abc.py', reloading
+2024-08-12 10:13:17,112 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site.py', reloading
+2024-08-12 10:13:17,114 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\stat.py', reloading
+2024-08-12 10:13:17,115 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\_collections_abc.py', reloading
+2024-08-12 10:13:17,117 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\ntpath.py', reloading
+2024-08-12 10:13:17,119 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\genericpath.py', reloading
+2024-08-12 10:13:17,121 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\_sitebuiltins.py', reloading
+2024-08-12 10:13:17,123 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\_bootlocale.py', reloading
+2024-08-12 10:13:17,127 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\_distutils_hack\\__init__.py', reloading
+2024-08-12 10:13:17,129 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\types.py', reloading
+2024-08-12 10:13:17,130 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\importlib\\__init__.py', reloading
+2024-08-12 10:13:17,131 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\warnings.py', reloading
+2024-08-12 10:13:17,133 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\importlib\\util.py', reloading
+2024-08-12 10:13:17,134 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\importlib\\abc.py', reloading
+2024-08-12 10:13:17,135 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\importlib\\machinery.py', reloading
+2024-08-12 10:13:17,136 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\typing.py', reloading
+2024-08-12 10:13:17,137 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\collections\\__init__.py', reloading
+2024-08-12 10:13:17,139 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\heapq.py', reloading
+2024-08-12 10:13:17,141 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\keyword.py', reloading
+2024-08-12 10:13:17,142 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\operator.py', reloading
+2024-08-12 10:13:17,144 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\reprlib.py', reloading
+2024-08-12 10:13:17,146 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\collections\\abc.py', reloading
+2024-08-12 10:13:17,147 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\contextlib.py', reloading
+2024-08-12 10:13:17,148 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\functools.py', reloading
+2024-08-12 10:13:17,150 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\re.py', reloading
+2024-08-12 10:13:17,151 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\enum.py', reloading
+2024-08-12 10:13:17,153 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\sre_compile.py', reloading
+2024-08-12 10:13:17,154 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\sre_parse.py', reloading
+2024-08-12 10:13:17,155 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\sre_constants.py', reloading
+2024-08-12 10:13:17,157 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\copyreg.py', reloading
+2024-08-12 10:13:17,162 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\win32\\lib\\pywin32_bootstrap.py', reloading
+2024-08-12 10:13:17,191 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\__future__.py', reloading
+2024-08-12 10:13:17,192 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\bisect.py', reloading
+2024-08-12 10:13:17,193 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\inspect.py', reloading
+2024-08-12 10:13:17,195 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\ast.py', reloading
+2024-08-12 10:13:17,199 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\dis.py', reloading
+2024-08-12 10:13:17,200 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\opcode.py', reloading
+2024-08-12 10:13:17,203 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\linecache.py', reloading
+2024-08-12 10:13:17,204 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\tokenize.py', reloading
+2024-08-12 10:13:17,206 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\token.py', reloading
+2024-08-12 10:13:17,209 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\fnmatch.py', reloading
+2024-08-12 10:13:17,211 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\posixpath.py', reloading
+2024-08-12 10:13:17,213 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\textwrap.py', reloading
+2024-08-12 10:13:17,216 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\gettext.py', reloading
+2024-08-12 10:13:17,219 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\locale.py', reloading
+2024-08-12 10:13:17,232 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\signal.py', reloading
+2024-08-12 10:13:17,671 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:13:18,297 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:13:18,302 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:13:58,384 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_flask_server_20240812.py', reloading
+2024-08-12 10:13:58,384 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_flask_server_20240812.py', reloading
+2024-08-12 10:13:58,385 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_flask_server_20240812.py', reloading
+2024-08-12 10:13:58,416 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:13:58,416 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:13:58,417 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:13:58,417 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:13:58,512 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\__init__.py', reloading
+2024-08-12 10:13:58,523 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\exceptions.py', reloading
+2024-08-12 10:13:58,560 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\_base_connection.py', reloading
+2024-08-12 10:13:58,561 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\__init__.py', reloading
+2024-08-12 10:13:58,562 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\connection.py', reloading
+2024-08-12 10:13:58,563 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\timeout.py', reloading
+2024-08-12 10:13:58,564 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\request.py', reloading
+2024-08-12 10:13:58,565 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\util.py', reloading
+2024-08-12 10:13:58,570 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\response.py', reloading
+2024-08-12 10:13:58,571 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\retry.py', reloading
+2024-08-12 10:13:58,572 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\ssl_.py', reloading
+2024-08-12 10:13:58,575 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\url.py', reloading
+2024-08-12 10:13:58,585 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\ssltransport.py', reloading
+2024-08-12 10:13:58,586 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\wait.py', reloading
+2024-08-12 10:13:58,587 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\_collections.py', reloading
+2024-08-12 10:13:58,589 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\_version.py', reloading
+2024-08-12 10:13:58,589 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\connectionpool.py', reloading
+2024-08-12 10:13:58,591 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\_request_methods.py', reloading
+2024-08-12 10:13:58,596 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\filepost.py', reloading
+2024-08-12 10:13:58,598 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\fields.py', reloading
+2024-08-12 10:13:58,600 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\response.py', reloading
+2024-08-12 10:13:58,601 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\connection.py', reloading
+2024-08-12 10:13:58,603 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\ssl_match_hostname.py', reloading
+2024-08-12 10:13:58,606 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\util\\proxy.py', reloading
+2024-08-12 10:13:58,608 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\urllib3\\poolmanager.py', reloading
+2024-08-12 10:13:58,729 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:13:59,241 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:13:59,244 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:13:59,263 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:54] - INFO: factory: shangyongche
+2024-08-12 10:14:02,187 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_ÉÌÓÃ³µ.py[line:65] - INFO: axle_param: {'axle_type': 'µ¥ÇÅ', 'T1': '0.4', 'P13': '-0.0'}
+2024-08-12 10:14:02,187 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:88] - INFO: ÏìÓ¦Ê±¼ä 2.9229259490966797
+2024-08-12 10:14:02,187 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: 10.2.82.101 - - [12/Aug/2024 10:14:02] "GET / HTTP/1.1" 200 -
+2024-08-12 10:14:16,283 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:54] - INFO: factory: shangyongche
+2024-08-12 10:14:19,255 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_ÉÌÓÃ³µ.py[line:65] - INFO: axle_param: {'axle_type': 'µ¥ÇÅ', 'T1': '0.4', 'P13': '-0.0'}
+2024-08-12 10:14:19,255 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:88] - INFO: ÏìÓ¦Ê±¼ä 2.971707582473755
+2024-08-12 10:14:19,256 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: 10.2.82.101 - - [12/Aug/2024 10:14:19] "GET / HTTP/1.1" 200 -
+2024-08-12 10:14:34,966 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:14:34,967 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:14:34,967 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:14:34,968 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:14:35,330 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:54] - INFO: factory: dangjiazhuang
+2024-08-12 10:14:35,340 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\flask\\app.py', reloading
+2024-08-12 10:14:35,358 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: 10.2.82.101 - - [12/Aug/2024 10:14:35] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2024-08-12 10:14:35,362 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\requests\\models.py', reloading
+2024-08-12 10:14:35,363 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\__init__.py', reloading
+2024-08-12 10:14:35,364 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\decoder.py', reloading
+2024-08-12 10:14:35,365 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'D:\\ProgramData\\Anaconda3\\envs\\py39\\Lib\\site-packages\\simplejson\\scanner.py', reloading
+2024-08-12 10:14:35,888 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:14:36,479 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:14:36,482 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:14:53,894 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:14:53,894 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:14:53,895 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:14:53,895 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 10:14:54,173 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:54] - INFO: factory: shangyongche
+2024-08-12 10:14:54,830 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:14:55,379 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:14:55,382 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:15:07,092 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:54] - INFO: factory: shangyongche
+2024-08-12 10:15:10,029 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_ÉÌÓÃ³µ.py[line:65] - INFO: axle_param: {'axle_type': 'µ¥ÇÅ', 'T1': '0.4', 'P13': '-0.0'}
+2024-08-12 10:15:10,029 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:88] - INFO: ÏìÓ¦Ê±¼ä 2.9365177154541016
+2024-08-12 10:15:10,029 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: 10.2.82.101 - - [12/Aug/2024 10:15:10] "GET / HTTP/1.1" 200 -
+2024-08-12 10:16:11,228 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo1.py', reloading
+2024-08-12 10:16:12,237 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:16:12,776 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:16:12,780 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:16:39,272 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo1.py', reloading
+2024-08-12 10:16:39,272 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo1.py', reloading
+2024-08-12 10:16:39,272 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo1.py', reloading
+2024-08-12 10:16:39,273 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:16:39,279 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:16:39,279 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:16:40,061 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:16:40,580 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:16:40,583 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:17:08,203 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:17:08,204 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:17:08,204 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:17:09,365 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:17:09,910 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:17:09,914 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:17:22,906 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:17:22,907 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:17:22,907 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:17:23,142 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:17:23,695 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:17:23,698 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:17:39,129 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo1.py', reloading
+2024-08-12 10:17:39,133 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\demo2.py', reloading
+2024-08-12 10:17:39,925 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 10:17:40,457 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 10:17:40,460 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 10:18:12,064 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_µ³¼Ò×¯¿¨³µ.py[line:44] - INFO: axle_param: {'axle_type': 'µ¥ÇÅ', 'T1': '0.9', 'P13': '-1.3'}
+2024-08-12 10:18:27,449 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_µ³¼Ò×¯¿¨³µ.py[line:44] - INFO: axle_param: {'axle_type': 'µ¥ÇÅ', 'T1': '0.3', 'P13': '1.4'}
+2024-08-12 10:18:57,898 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_µ³¼Ò×¯¿¨³µ.py[line:44] - INFO: axle_param: {'axle_type': 'µ¥ÇÅ', 'T1': '1.7', 'P13': '0.2'}
+2024-08-12 10:21:33,970 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_µ³¼Ò×¯¿¨³µ.py[line:44] - INFO: axle_param: {'axle_type': 'µ¥ÇÅ', 'T1': '0.9', 'P13': '-1.3'}
+2024-08-12 10:24:34,605 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_µ³¼Ò×¯¿¨³µ.py[line:44] - INFO: axle_param: {'axle_type': 'Ë«ÇÅ', 'T1': '0.9', 'T2': '1.5', 'P13': '-1.3', 'P12': '0.7'}
+2024-08-12 10:25:35,613 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\ocr_µ³¼Ò×¯¿¨³µ.py[line:44] - INFO: axle_param: {'axle_type': 'µ¥ÇÅ', 'T1': '1.7', 'P13': '0.2'}
+2024-08-12 11:20:02,965 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5050
+ * Running on http://10.2.82.101:5050
+2024-08-12 11:20:02,966 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: [33mPress CTRL+C to quit[0m
+2024-08-12 11:20:02,974 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 11:20:03,497 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 11:20:03,501 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 11:20:13,120 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 11:20:13,121 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 11:20:13,121 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 11:20:13,121 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 11:20:13,122 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Detected change in 'E:\\ÖØÆû´úÂë\\2024ËÄÂÖ¶¨Î»ÏîÄ¿\\program_code\\z_test_flask.py', reloading
+2024-08-12 11:20:13,400 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:54] - INFO: factory: laiwu
+2024-08-12 11:20:13,847 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Restarting with watchdog (windowsapi)
+2024-08-12 11:20:14,403 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - WARNING:  * Debugger is active!
+2024-08-12 11:20:14,407 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO:  * Debugger PIN: 124-912-404
+2024-08-12 11:20:18,260 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:54] - INFO: factory: laiwu
+2024-08-12 11:20:23,893 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:62] - INFO: axle_param: {'axle_type': 'Ë«ÇÅ', 'vin': 'RA152497', 'S': '-0.6', 'T1': '3.12', 'T2': '1.98', 'P13': '-6.21', 'P12': '19.50'}
+2024-08-12 11:20:23,893 - E:\ÖØÆû´úÂë\2024ËÄÂÖ¶¨Î»ÏîÄ¿\program_code\z_flask_server_20240812.py[line:91] - INFO: ÏìÓ¦Ê±¼ä 5.633372068405151
+2024-08-12 11:20:23,894 - D:\ProgramData\Anaconda3\envs\py39\lib\site-packages\werkzeug\_internal.py[line:96] - INFO: 10.2.82.101 - - [12/Aug/2024 11:20:23] "GET / HTTP/1.1" 200 -
